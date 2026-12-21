@@ -90,6 +90,7 @@ This repository maintains a curated list of research papers on **Large Language 
 | [Collaboration of large language models and small recommendation models for device-cloud recommendation](https://dl.acm.org/doi/abs/10.1145/3690624.3709335) | 2025 | KDD        | LLM 与小模型协同推荐                |
 | [Integrating large language models into recommendation via mutual augmentation and adaptive aggregation](https://ieeexplore.ieee.org/abstract/document/11355919/) | 2026 | IEEE JSTSP | LLM 与传统模型互增强融合            |
 | [Enhanced recommendation combining collaborative filtering and large language models](https://dl.acm.org/doi/abs/10.1145/3732801.3732809) | 2025 | ICECTA     | 协同过滤+LLM融合                    |
+| [ReMynd](https://remyndai.com) | 为你的 Mac 和 AI Agent 打造的本地照相记忆桌面应用。 | - | - |
 
 ---
 
